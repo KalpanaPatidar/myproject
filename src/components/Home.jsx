@@ -28,7 +28,7 @@ const Home = () => {
         {/* Right Side Image and Social Icons */}
         <div className="col-md-6 d-flex flex-column align-items-center justify-content-center">
           <div className="circle-wrapper fancy-border mb-3 ">
-            <img src="/image1.png" alt="Profile" className="profile-image" />
+            <img src="image1.png" alt="Profile" className="profile-image" />
           </div>
 
           {/* Social Icons Centered */}

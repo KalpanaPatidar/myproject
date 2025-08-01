@@ -9,7 +9,7 @@ const AboutMe = () => {
           <div className="col-lg-6 d-flex justify-content-center">
             <div className="circle-wrapper">
               <img
-                src="/image2.png"
+                src="image2.png"
                 alt="About Me"
                 className="profile-image"
               />

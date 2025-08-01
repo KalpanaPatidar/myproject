@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-// Inside App.js or index.js
+
 import './Navbar.css';
 
 
@@ -66,11 +66,10 @@ const Navbar = () => {
               border: 'none',
             }}
             onClick={() => {
-              // Option 1: Show alert
+              
               alert('Downloading CV...');
 
-              // Option 2 (Recommended): Redirect to file download
-              // window.open('/cv.pdf'); // Uncomment if /public/cv.pdf exists
+           
             }}
           >
             Download CV
