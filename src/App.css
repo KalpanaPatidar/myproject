@@ -1,0 +1,28 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+.light-mode {
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+.navbar-nav .nav-link {
+  margin-right: 15px;
+}
+
+.social-icons i {
+  font-size: 1.5rem;
+  color: orange;
+  cursor: pointer;
+}
+
+.progress {
+  height: 8px;
+  background-color: #ddd;
+}

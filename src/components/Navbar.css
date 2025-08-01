@@ -1,0 +1,77 @@
+/* Light Theme
+.light-mode {
+  background-color: white;
+  color: #111;
+}
+
+/* Dark Theme */
+.dark-mode {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+.dark-mode .card,
+.dark-mode .bg-light {
+  background-color: #1e1e1e !important;
+  color: #fff !important;
+}
+
+.light-mode .bg-dark,
+.light-mode .navbar-dark {
+  background-color: white !important;
+  color: #111 !important;
+} */
+
+
+/* Contact.css */
+
+.contact-section {
+  padding-top: 3rem;
+  padding-bottom: 2rem;
+  background-color: var(--background);
+  color: var(--text);
+}
+
+.contact-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.contact-heading {
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: var(--text);
+}
+
+.contact-desc {
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+  color: var(--text);
+}
+
+.contact-input-group {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.contact-input {
+  max-width: 300px;
+  padding: 0.5rem;
+  border-radius: 8px;
+  background-color: var(--input-bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  outline: none;
+}
+
+.contact-button {
+  background-color: #FD6F00;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
